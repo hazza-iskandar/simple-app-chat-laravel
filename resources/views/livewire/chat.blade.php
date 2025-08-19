@@ -8,7 +8,6 @@
                 {{-- <p class="text-xs text-gray-500">online</p> --}}
             </div>
         </div>
-
         {{-- Chat Messages --}}
         <div class="flex-1 overflow-y-auto p-4 space-y-4" wire:poll>
             @foreach ($messages as $message)
@@ -17,7 +16,6 @@
                         <h1 class="text-[12px] font-semibold">{{ $message->fromUser->name }}</h1>
                         <p class="text-md">{{ $message->message }}</p>
                         <span class="text-xs text-white-500">{{ $message->created_at->diffForHumans() }}</span>
-
                     </div>
                 </div>
             @endforeach
